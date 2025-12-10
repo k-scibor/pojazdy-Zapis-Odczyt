@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="pojazdy.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout>
+            <Image
+                x:Name="zdjecie"
+                Source="a1.png"/>
+            <Label
+                x:Name="Marka"/>
+            <Label
+                x:Name="Model"/>
+            <Label
+                x:Name="Kolor"/>
+            <Label
+                x:Name="Rocznik"/>
+            <Label
+                x:Name="Przebieg"/>
+            <Label
+                x:Name="Cena"/>
+            <HorizontalStackLayout>
+                <Button
+                    x:Name="poprzedni"
+                    Text="Poprzedni"
+                    Clicked="poprzedni_Clicked"/>
+                <Button
+                    x:Name="nastepny"
+                    Text="Następny"
+                    Clicked="nastepny_Clicked"/>
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
